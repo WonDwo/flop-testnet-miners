@@ -747,7 +747,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -759,7 +759,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2427,7 +2427,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2439,7 +2439,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2451,7 +2451,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2460,10 +2460,10 @@
       "operator": "WonDwo",
       "miner": "5DP5wLj8K98AshnV1ZGxdB6UhyNSWyh9evpxcWrqKHfEbTLN",
       "endpoint": "https://neuf-08.trenddddd.com",
-      "model": "qwen/qwen3-32b-fp8",
-      "modelHash": "0x68ea6d37ba07a5725bd9ec63053ea7b3cca2a224282b816b66fd43e73696bd8e",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2475,7 +2475,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
@@ -2487,7 +2487,7 @@
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1.0,
-      "recommendedEscrowFlop": 2.5,
+      "recommendedEscrowFlop": 1.0,
       "maxTurns": 1024,
       "maxDurationSeconds": 1200
     },
