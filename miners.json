@@ -3028,8 +3028,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "pro-s02",
@@ -3041,8 +3040,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "pro-s03",
@@ -3054,8 +3052,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "pro-s04",
@@ -3079,8 +3076,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "pro-s06",
@@ -3092,8 +3088,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "floppy-a6000",
