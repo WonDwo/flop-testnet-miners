@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 341,
+  "count": 339,
   "miners": [
     {
       "name": "m01",
@@ -744,18 +744,6 @@
       "operator": "WonDwo",
       "miner": "5GKwGCjrw1o4TuHgvcE76t7VfGukX1NfPh9oXJ97Jp26myG3",
       "endpoint": "https://snipe-02.trenddddd.com",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
-      "name": "snipe-04",
-      "operator": "WonDwo",
-      "miner": "5GerE9DJXhUTtbQ8o5rrq37J6QhPUA13LVDiqm5EZt7NmYWw",
-      "endpoint": "https://snipe-04.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
@@ -2436,18 +2424,6 @@
       "operator": "WonDwo",
       "miner": "5CRsyUfBYa3UciiGEMSSKxkNfvSHRktzwY66MefmZqxFxVDb",
       "endpoint": "https://neuf-09.trenddddd.com",
-      "model": "qwen/qwen3-14b",
-      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 1,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 1200
-    },
-    {
-      "name": "neuf-14",
-      "operator": "WonDwo",
-      "miner": "5GH3tcnJda81PCyktJExMAKezGFBZBuLFAWUJb236Cng9m26",
-      "endpoint": "https://neuf-14.trenddddd.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
       "minEscrowFlop": 1,
