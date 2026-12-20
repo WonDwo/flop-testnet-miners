@@ -3067,8 +3067,7 @@
       "minEscrowFlop": 1,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
-      "maxDurationSeconds": 1200,
-      "offerOnly": true
+      "maxDurationSeconds": 1200
     },
     {
       "name": "pro-s05",
