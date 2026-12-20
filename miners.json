@@ -2,7 +2,7 @@
   "network": "testnet",
   "updated_at": "2026-12-14T09:53:47Z",
   "indexer_url": "https://flopmesh.com",
-  "count": 339,
+  "count": 340,
   "miners": [
     {
       "name": "m01",
@@ -698,7 +698,7 @@
       "endpoint": "https://miner1.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 64,
       "maxDurationSeconds": 3600
@@ -710,7 +710,7 @@
       "endpoint": "https://miner2.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 64,
       "maxDurationSeconds": 3600
@@ -722,7 +722,7 @@
       "endpoint": "https://miner3.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 64,
       "maxDurationSeconds": 3600
@@ -734,7 +734,7 @@
       "endpoint": "https://miner4.r2d2-flop.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 2e-8,
+      "minEscrowFlop": 2e-08,
       "recommendedEscrowFlop": 1.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -2366,7 +2366,7 @@
       "endpoint": "https://miner3.uzoopapa.com",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.000001,
+      "minEscrowFlop": 1e-06,
       "recommendedEscrowFlop": 0.5,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -3067,6 +3067,18 @@
       "maxDurationSeconds": 1200
     },
     {
+      "name": "pro-s07",
+      "operator": "WonDwo",
+      "miner": "5EPLK39ykb8VQPu8WJh8X9geMd5bXBqj6nsuWgpvh4Zmday6",
+      "endpoint": "https://pro-s07-d.trenddddd.com:40063",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
+    },
+    {
       "name": "floppy-a6000",
       "operator": "rafavinc",
       "miner": "5Do2jqXP6FdEztHRHxQ9ddrn9TvnGgDwpFHWKwoZjiiU6hia",
@@ -3169,7 +3181,7 @@
       "endpoint": "https://p1.floppinminer.live",
       "model": "qwen/qwen2.5-14b-instruct",
       "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
-      "minEscrowFlop": 2.0000000001e-8,
+      "minEscrowFlop": 2.0000000001e-08,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -3181,7 +3193,7 @@
       "endpoint": "https://p2.floppinminer.live",
       "model": "qwen/qwen2.5-14b-instruct",
       "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
-      "minEscrowFlop": 2.0000000001e-8,
+      "minEscrowFlop": 2.0000000001e-08,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -3193,7 +3205,7 @@
       "endpoint": "https://p3.floppinminer.live",
       "model": "qwen/qwen2.5-14b-instruct",
       "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
-      "minEscrowFlop": 2.0000000001e-8,
+      "minEscrowFlop": 2.0000000001e-08,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -3205,7 +3217,7 @@
       "endpoint": "https://p4.floppinminer.live",
       "model": "qwen/qwen2.5-14b-instruct",
       "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
-      "minEscrowFlop": 2.0000000001e-8,
+      "minEscrowFlop": 2.0000000001e-08,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
@@ -3217,7 +3229,7 @@
       "endpoint": "https://p5.floppinminer.live",
       "model": "qwen/qwen2.5-14b-instruct",
       "modelHash": "0xbc9c24b9111f537af7734d1cacfde96350406d1b253f205defe35bc8c05f0b1a",
-      "minEscrowFlop": 2.0000000001e-8,
+      "minEscrowFlop": 2.0000000001e-08,
       "recommendedEscrowFlop": 1,
       "maxTurns": 1024,
       "maxDurationSeconds": 3600
