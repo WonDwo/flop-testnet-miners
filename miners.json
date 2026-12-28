@@ -835,7 +835,7 @@
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
       "minEscrowFlop": 0.1,
       "recommendedEscrowFlop": 0.5,
-      "maxTurns": 1024,
+      "maxTurns": 20,
       "maxDurationSeconds": 1200
     },
     {
@@ -857,9 +857,9 @@
       "endpoint": "https://m6.35-210-128-109.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.1,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 5,
+      "maxTurns": 64,
       "maxDurationSeconds": 1200
     },
     {
@@ -3118,7 +3118,7 @@
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
       "minEscrowFlop": 0.1,
       "recommendedEscrowFlop": 0.5,
-      "maxTurns": 1024,
+      "maxTurns": 20,
       "maxDurationSeconds": 1200
     },
     {
@@ -3130,7 +3130,7 @@
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
       "minEscrowFlop": 0.1,
       "recommendedEscrowFlop": 0.5,
-      "maxTurns": 1024,
+      "maxTurns": 20,
       "maxDurationSeconds": 1200
     },
     {
@@ -3142,7 +3142,7 @@
       "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
       "minEscrowFlop": 0.1,
       "recommendedEscrowFlop": 0.5,
-      "maxTurns": 1024,
+      "maxTurns": 20,
       "maxDurationSeconds": 1200
     },
     {
@@ -3152,9 +3152,9 @@
       "endpoint": "https://m5b.35-210-128-109.sslip.io",
       "model": "qwen/qwen3-14b",
       "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
-      "minEscrowFlop": 0.1,
-      "recommendedEscrowFlop": 1,
-      "maxTurns": 1024,
+      "minEscrowFlop": 4.5,
+      "recommendedEscrowFlop": 5,
+      "maxTurns": 64,
       "maxDurationSeconds": 1200
     },
     {
