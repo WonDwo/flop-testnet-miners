@@ -6055,6 +6055,18 @@
       "recommendedEscrowFlop": 5.35,
       "maxTurns": 20,
       "maxDurationSeconds": 1800
+    },
+    {
+      "name": "miner1",
+      "operator": "bitborker",
+      "miner": "5DAaTM87JiNqomaVmRSUZqkT3uty4XuCDqGDighHWqyTUhhe",
+      "endpoint": "https://miner1.hashwriter.com",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 1,
+      "recommendedEscrowFlop": 1,
+      "maxTurns": 1024,
+      "maxDurationSeconds": 1200
     }
   ],
   "updated": "2026-12-26T09:54:35Z",
