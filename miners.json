@@ -4587,12 +4587,12 @@
       "operator": "cantsleep18",
       "miner": "5CFdz4qELou37mKNRZ74D3vqAzSfkfLwPeErYdiU4z5H7LXx",
       "endpoint": "https://flop3.cantsleep.trade",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 1.5,
-      "recommendedEscrowFlop": 2,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 12,
+      "recommendedEscrowFlop": 13,
+      "maxTurns": 20,
+      "maxDurationSeconds": 2400
     },
     {
       "name": "youpd-miner02",
@@ -4803,12 +4803,12 @@
       "operator": "cantsleep18",
       "miner": "5EvpFnVZDkcEfw6UqFMUUGYqkPnLDsHitGeWUhP6mKuqbQYL",
       "endpoint": "https://flop4.cantsleep.trade",
-      "model": "qwen/qwen3-4b",
-      "modelHash": "0xf2a08aee12ffc0695999ece482a09fc85dd3d6abed479ea7445533f42cc4da21",
-      "minEscrowFlop": 1.5,
-      "recommendedEscrowFlop": 2,
-      "maxTurns": 1024,
-      "maxDurationSeconds": 3600
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 12,
+      "recommendedEscrowFlop": 13,
+      "maxTurns": 20,
+      "maxDurationSeconds": 2400
     },
     {
       "name": "jshan94-3090",
