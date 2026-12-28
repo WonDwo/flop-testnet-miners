@@ -5075,12 +5075,24 @@
       "operator": "marcusm4ximus",
       "miner": "5Cvv1nj8Cr55VxrZJXH14xZYTPCpvnyqjZVcHuo4CpfScfqd",
       "endpoint": "https://m1.marcusm4ximus.xyz",
-      "model": "qwen/qwen3-8b",
-      "modelHash": "0x2dc476dabd39fb86d216e04f3c50313a22fa9e5bfa65f8e236557c30ddfaba55",
-      "minEscrowFlop": 4.9,
-      "recommendedEscrowFlop": 5.0,
-      "maxTurns": 2,
-      "maxDurationSeconds": 1200
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8.5,
+      "recommendedEscrowFlop": 8.5,
+      "maxTurns": 16,
+      "maxDurationSeconds": 3600
+    },
+    {
+      "name": "marcus-m2",
+      "operator": "marcusm4ximus",
+      "miner": "5FEgHgm3rd7t4oLAN42ZfE16pfazMh1SoiHo3xrFMbp3ykgQ",
+      "endpoint": "https://m2.marcusm4ximus.xyz",
+      "model": "qwen/qwen3-14b",
+      "modelHash": "0x4f8fcb1427199f8eaeaab751b6df123366a5792d021a695223c2c78e9e2634ce",
+      "minEscrowFlop": 8.5,
+      "recommendedEscrowFlop": 8.5,
+      "maxTurns": 16,
+      "maxDurationSeconds": 3600
     },
     {
       "name": "dukgu121-5060ti-5",
